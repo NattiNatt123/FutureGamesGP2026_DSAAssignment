@@ -20,15 +20,15 @@ namespace Environment
             }
             return queue[0];
         }
-        public T Dequeue()
-        {
-        if(queue.Count == 0)
-        {
-            throw new Exception("The queue is empty, cannot Dequeue.");
-        }
-        T topOfQueue = queue[0];
-        queue.RemoveAt(index: 0);      
-        }
+        //public T Dequeue()
+        //{
+        //if(queue.Count == 0)
+        //{
+        //    throw new Exception("The queue is empty, cannot Dequeue.");
+        //}
+        //T topOfQueue = queue[0];
+        //queue.RemoveAt(index: 0);      
+        //}
    
     private static void Merge(int[] inArray, int Left, int Middle, int Right)
     {

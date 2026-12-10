@@ -1,5 +1,6 @@
 namespace Environment {
     public interface IInteractable {
-        abstract void OnInteract();
+        public string InteractMessage { get; }
+        public void OnInteract();
     }
 }
